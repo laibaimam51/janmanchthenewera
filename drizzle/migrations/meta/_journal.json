@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796011758725,
+      "tag": "0000_restrict_public_reads",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796125618436,
+      "tag": "0001_scope_member_reads",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796311698744,
+      "tag": "0002_scope_badge_visibility",
+      "breakpoints": true
+    }
+  ]
+}
